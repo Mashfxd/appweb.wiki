@@ -1,4 +1,4 @@
-# La aplicación web sera basada en un sistema de prestamos y cobros lo cual se muestra a  continuación:
+# La aplicación web sera basada en un sistema de prestamos lo cual lo alojaremos en el hosting 000webhost y cobros lo cual se muestra a  continuación:
 
 *tendrá un inicio de sesión <br>
 
