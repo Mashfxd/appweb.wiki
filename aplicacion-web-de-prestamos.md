@@ -1,0 +1,1 @@
+La aplicacion web sera basada en un sistema de prestamos y cobros
