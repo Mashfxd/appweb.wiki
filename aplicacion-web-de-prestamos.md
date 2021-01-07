@@ -1,6 +1,6 @@
 # La aplicación web sera basada en un sistema de prestamos lo cual lo alojaremos en el hosting 000webhost y cobros lo cual se muestra a  continuación:
 
-* Usaremos una base de datos simple de 4 tablas <br>
+* Usaremos una base de datos simple de 6 tablas <br>
 
 * Tendrá un inicio de sesión <br>
 
